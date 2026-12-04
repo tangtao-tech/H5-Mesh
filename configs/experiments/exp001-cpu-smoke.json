@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "study": "RH02",
+  "experiment": "EXP-001",
+  "scope": "single_seed_cpu_smoke_not_confirmatory",
+  "model": "M01",
+  "model_seed": 11,
+  "shuffle_seed": 23,
+  "data_seeds": {"train":6101,"dev":6102,"id":6103},
+  "sample_counts": {"train":8192,"dev":512,"id":1024},
+  "lengths": [2,8],
+  "width": 64,
+  "heads": 4,
+  "batch_size": 64,
+  "steps": 1200,
+  "checkpoints": [0,300,600,900,1200],
+  "overfit_steps": 200,
+  "learning_rate": 0.001,
+  "cpu_threads": 2,
+  "wall_timeout_seconds": 180,
+  "paid_budget": 0
+}

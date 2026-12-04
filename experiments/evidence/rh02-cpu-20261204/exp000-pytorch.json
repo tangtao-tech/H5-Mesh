@@ -1,0 +1,31 @@
+{
+  "torch": "2.15.0+cpu",
+  "device": "cpu",
+  "seed": 17,
+  "repeat": {
+    "1": {
+      "traces": [
+        "AB",
+        "AB"
+      ],
+      "parameters": 33953,
+      "max_abs_output_delta": 0.0,
+      "max_abs_parameter_grad_delta": 0.0,
+      "tolerance": 1e-07
+    },
+    "2": {
+      "traces": [
+        "ABAB",
+        "AABB"
+      ],
+      "parameters": 33953
+    },
+    "4": {
+      "traces": [
+        "ABABABAB",
+        "AAAABBBB"
+      ],
+      "parameters": 33953
+    }
+  }
+}
