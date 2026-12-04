@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "dataset": "T01-two-step-v1",
+  "seed": 20261204,
+  "provenance": "synthetic; no external or personal data",
+  "python_baseline": "3.12",
+  "modulus": 97,
+  "program_length": 2,
+  "fields": [
+    "initial",
+    "op1",
+    "arg1",
+    "op2",
+    "arg2",
+    "target",
+    "pair_id"
+  ],
+  "model_input_fields": [
+    "initial",
+    "op1",
+    "arg1",
+    "op2",
+    "arg2"
+  ],
+  "files": {
+    "train.csv": {
+      "rows": 3492,
+      "sha256": "8e1b6d47d0596107aef59d3d85d357396d7450967a1fc9a6cd051697674b132e",
+      "bytes": 71945
+    },
+    "dev.csv": {
+      "rows": 873,
+      "sha256": "4e31c9668ac62f60f19fd100bdb8422c8742dcb72954004c8e0e280e5d4278f1",
+      "bytes": 18042
+    },
+    "id_test.csv": {
+      "rows": 873,
+      "sha256": "bd8f59900cd23759d6e232da6fff0d40f2fbd528fabcb32573416b3e42a571f1",
+      "bytes": 18020
+    },
+    "swap_test.csv": {
+      "rows": 256,
+      "sha256": "1521c2bd33877a3affa4fa78ad89e07f1721298e86512932e8980d6f36b2539e",
+      "bytes": 6351
+    },
+    "reset_test.csv": {
+      "rows": 128,
+      "sha256": "772b43c7f9cd02584bf7889705f8fd5c6920fadbebbc8a929565fa0d27351ff1",
+      "bytes": 2483
+    }
+  },
+  "train_dev_id_counts_per_op_pair_per_target": {
+    "train": 4,
+    "dev": 1,
+    "id_test": 1
+  },
+  "old_exp001_excluded_unordered_families": 1365,
+  "verified_labels": 5622,
+  "cross_split_exact_overlap": 0,
+  "cross_split_reversed_order_family_overlap": 0,
+  "swap_pairs": 128,
+  "reset_cases": 128,
+  "formal_length_ood_included": false
+}
