@@ -1,0 +1,2 @@
+# V0 CPU reference runtime. PyTorch is installed separately per device.
+numpy==2.3.5

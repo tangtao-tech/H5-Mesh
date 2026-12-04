@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"T01","modulus":97,"train_lengths":[2,8],"ood_lengths":[9,16],"diagnostics":["order_swap","mul_zero_stratum"]}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "EXP-002",
+  "kind": "planned",
+  "device": "gpu",
+  "models": [
+    "M03",
+    "M07-local-only"
+  ],
+  "repeats": [
+    2
+  ],
+  "tasks": [
+    "T01"
+  ],
+  "paired_seeds": [
+    101,
+    102,
+    103
+  ]
+}

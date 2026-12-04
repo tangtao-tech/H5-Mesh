@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "levels": [
+    "layer",
+    "block",
+    "system",
+    "domain",
+    "body"
+  ],
+  "active": [
+    "M01",
+    "M03",
+    "M07-local-only"
+  ],
+  "draft": [
+    "M02",
+    "M04",
+    "M05",
+    "M06",
+    "M07-full",
+    "HAT-MoE"
+  ]
+}

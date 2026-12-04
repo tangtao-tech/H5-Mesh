@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "EXP-000",
+  "kind": "cpu_reference",
+  "device": "cpu",
+  "max_seconds": 30,
+  "paid_budget": 0,
+  "models": [
+    "M03",
+    "M07-local-only"
+  ],
+  "repeats": [
+    1,
+    2,
+    4
+  ]
+}

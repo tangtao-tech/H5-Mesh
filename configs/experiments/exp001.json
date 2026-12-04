@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "EXP-001",
+  "kind": "planned",
+  "device": "cpu",
+  "models": [
+    "M01"
+  ],
+  "repeats": [
+    1
+  ],
+  "tasks": [
+    "T01"
+  ],
+  "seed": 6101
+}
