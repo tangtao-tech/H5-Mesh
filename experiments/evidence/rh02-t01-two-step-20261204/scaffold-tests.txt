@@ -1,0 +1,12 @@
+test_budget (test_v0.Contracts.test_budget) ... ok
+test_cli_run_and_refuse (test_v0.Contracts.test_cli_run_and_refuse) ... ok
+test_metrics (test_v0.Contracts.test_metrics) ... ok
+test_schedules (test_v0.Contracts.test_schedules) ... ok
+test_splits (test_v0.Contracts.test_splits) ... ok
+test_task_oracles (test_v0.Contracts.test_task_oracles) ... ok
+test_paired_output_gradient_and_trace (test_v0.OptionalTorch.test_paired_output_gradient_and_trace) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.015s
+
+OK

@@ -1,0 +1,15 @@
+{
+  "experiment": "RH02-T01-TWO-STEP-DIAG",
+  "base_commit": "5733fbbb54c7618495aa898bc201cc170c3fef52",
+  "dataset": "t01-two-step-v1",
+  "model_seed": 11,
+  "sampling_seed": 23,
+  "width": 64,
+  "heads": 4,
+  "steps": 1200,
+  "batch": 64,
+  "threads": 2,
+  "learning_rate": 0.001,
+  "paid_compute": 0,
+  "max_seconds": 180
+}
